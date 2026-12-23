@@ -3,7 +3,7 @@
   const source = window.HFUGUE_SAFETY_DATA || {};
   const cw = new Map((source.rows || []).map(([id,cat4,cat9,cat10b,hazards,docs]) =>
     [String(id), {limits:{cat4,cat9,cat10b},hazards,docs}]));
-  const molecules = new Map((source.singleMolecules || []).map(r => [r.cas,r]));
+  const molecules = new Map((source.singleMolecules || []).flatMap(r => [r.cas,...(r.relatedCas||[])].map(cas=>[cas,r])));
   // Old browser records can retain a previous ID. Resolve CW bases by their
   // original product identity, never by a similar/suggested scent name.
   const normalizeBaseName = name => String(name || '').normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();

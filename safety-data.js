@@ -785,5 +785,240 @@ window.HFUGUE_SAFETY_DATA.singleMolecules=[
     "ifra": "IFRA 第51次修訂索引：未查得獨立數值限量標準。不代表可直接接觸皮膚或免除成品安全評估；仍須核對供應商規格。",
     "limits": null,
     "specification": ""
+  },
+  {
+    "usage": null,
+    "usageBasis": "未提供經核對的試作用量；依課堂實際稀釋液與配方目的設定。",
+    "usageEvidence": "教材氣味及功能描述，不是安全上限。",
+    "amendment": "51st",
+    "reviewed": "2026-12-23",
+    "supplierStatus": "待核對實際品級／批次 SDS、純度、稀釋狀態、規格及合規文件",
+    "specification": "",
+    "id": 10,
+    "en": "Hedione",
+    "cn": "二氫茉莉酮酸甲酯",
+    "cas": "24851-98-7",
+    "inci": "METHYL DIHYDROJASMONATE",
+    "note": [
+      "Middle"
+    ],
+    "type": [
+      "Floral"
+    ],
+    "alias": [
+      "MDJ",
+      "Methyl Dihydrojasmonate"
+    ],
+    "odor": "透明、輕盈的茉莉樣花香；空氣感。",
+    "accords": "白花、茉莉、清新花香",
+    "ifraClass": "no_specific_standard",
+    "limits": null,
+    "ifra": "IFRA 第51次修訂索引未找到此 CAS 的獨立數值上限；不代表安全或無須查核。",
+    "sources": [
+      {
+        "label": "IFRA 51st 標準索引",
+        "url": "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-51st-amendment-index-of-ifra-standards.pdf"
+      }
+    ]
+  },
+  {
+    "usage": null,
+    "usageBasis": "未提供經核對的試作用量；依課堂實際稀釋液與配方目的設定。",
+    "usageEvidence": "教材氣味及功能描述，不是安全上限。",
+    "amendment": "51st",
+    "reviewed": "2026-12-23",
+    "supplierStatus": "待核對實際品級／批次 SDS、純度、稀釋狀態、規格及合規文件",
+    "specification": "",
+    "id": 16,
+    "en": "Iso E Super",
+    "cn": "異－E－超級（龍涎酮）",
+    "cas": "54464-57-2",
+    "relatedCas": [
+      "54464-59-4",
+      "68155-66-8",
+      "68155-67-9"
+    ],
+    "inci": "TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES",
+    "note": [
+      "Middle",
+      "Base"
+    ],
+    "type": [
+      "Woody",
+      "Amber"
+    ],
+    "alias": [
+      "OTNE",
+      "Iso-E Super"
+    ],
+    "odor": "柔和乾燥木質、琥珀與空間感。",
+    "accords": "乾木質、琥珀、透明木質",
+    "ifraClass": "restriction",
+    "limits": {
+      "cat4": 20,
+      "cat9": 2.4,
+      "cat10b": 6.6
+    },
+    "ifra": "IFRA OTNE 標準（第49次修訂，收錄於第51次修訂）：最終成品 w/w% Cat.4 20%；Cat.9 2.4%；Cat.10B 6.6%。同標準涵蓋異構物須合計；仍須依供應商規格複核。",
+    "gradeNote": "商品可能為異構物混合；所列 CAS 為代表 CAS，另涵蓋 54464-59-4、68155-66-8、68155-67-9；核對實際供應品。",
+    "sources": [
+      {
+        "label": "IFRA 51st OTNE 標準",
+        "url": "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-standards-51st-amendment.pdf#page=220"
+      },
+      {
+        "label": "IFRA 49th OTNE 標準（原文副本）",
+        "url": "https://www.perfumersworld.com/documents/Project-Templates/IFRA-Standards/Iso%20E%20Super%20-1-%281%2C2%2C3%2C4%2C5%2C6%2C7%2C8%20Octahydro-2%2C3%2C8%2C8-tetramethyl-2-naphthalenyl%29%20ethanone%20%28OTNE%29.pdf"
+      }
+    ]
+  },
+  {
+    "usage": null,
+    "usageBasis": "未提供經核對的試作用量；依課堂實際稀釋液與配方目的設定。",
+    "usageEvidence": "教材氣味及功能描述，不是安全上限。",
+    "amendment": "51st",
+    "reviewed": "2026-12-23",
+    "supplierStatus": "待核對實際品級／批次 SDS、純度、稀釋狀態、規格及合規文件",
+    "specification": "",
+    "id": 2052,
+    "en": "Cashmeran",
+    "cn": "喀什米爾酮",
+    "cas": "33704-61-9",
+    "inci": "DIHYDRO PENTAMETHYLINDANONE",
+    "note": [
+      "Middle",
+      "Base"
+    ],
+    "type": [
+      "Woody",
+      "Musky",
+      "Spicy"
+    ],
+    "alias": [
+      "DPMI"
+    ],
+    "odor": "溫暖木質、麝香、微辛香與厚實質地。",
+    "accords": "木質、麝香、琥珀",
+    "ifraClass": "restriction",
+    "limits": {
+      "cat4": 3.8,
+      "cat9": 0.13,
+      "cat10b": 0.28
+    },
+    "ifra": "IFRA DPMI 標準（第49次修訂，收錄於第51次修訂）：最終成品 w/w% Cat.4 3.8%；Cat.9 0.13%；Cat.10B 0.28%。",
+    "sources": [
+      {
+        "label": "IFRA DPMI 標準 IFRA_STD_028",
+        "url": "https://ifrafragrance.org/standards/IFRA_STD_028.pdf"
+      },
+      {
+        "label": "IFRA 51st 標準索引",
+        "url": "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-51st-amendment-index-of-ifra-standards.pdf"
+      }
+    ]
+  },
+  {
+    "usage": null,
+    "usageBasis": "未提供經核對的試作用量；依課堂實際稀釋液與配方目的設定。",
+    "usageEvidence": "教材氣味及功能描述，不是安全上限。",
+    "amendment": "51st",
+    "reviewed": "2026-12-23",
+    "supplierStatus": "待核對實際品級／批次 SDS、純度、稀釋狀態、規格及合規文件",
+    "specification": "",
+    "id": 17,
+    "en": "Galaxolide",
+    "cn": "佳樂麝香",
+    "cas": "1222-05-5",
+    "inci": "HEXAMETHYLINDANOPYRAN",
+    "note": [
+      "Base"
+    ],
+    "type": [
+      "Musky"
+    ],
+    "alias": [
+      "HHCB"
+    ],
+    "odor": "乾淨、柔和麝香與柔潤質地。",
+    "accords": "白麝香、清潔感、花香基底",
+    "ifraClass": "no_specific_standard",
+    "limits": null,
+    "ifra": "IFRA 第51次修訂索引未找到此 CAS 的獨立數值上限；第52次修訂須追蹤正式通知，不代表安全或免於查核。",
+    "gradeNote": "商品可能為稀釋液；須按瓶身及 SDS 確認有效含量及溶劑。",
+    "sources": [
+      {
+        "label": "IFRA 51st 標準索引",
+        "url": "https://d3t14p1xronwr0.cloudfront.net/docs/Standards-Documentation/ifra-51st-amendment-index-of-ifra-standards.pdf"
+      },
+      {
+        "label": "IFRA 52nd 修訂諮詢結束公告",
+        "url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-publishes-end-of-consultation-letter-for-the-52nd-amendment-to-the-ifra-standards"
+      }
+    ]
+  }
+];
+
+// Public teaching selection (Vol.2; confirmed by Hana 2026-12-23). Roles are contextual.
+window.HFUGUE_SAFETY_DATA.teachingMoleculeRevision="2026-12-23-v1";
+window.HFUGUE_SAFETY_DATA.teachingMolecules=[
+  {
+    "cas": "24851-98-7",
+    "odor": "透明、輕盈茉莉樣花香",
+    "roles": "擴散／橋接",
+    "studentId": 3101
+  },
+  {
+    "cas": "54464-57-2",
+    "odor": "柔和乾燥木質、琥珀",
+    "roles": "基底／擴散／骨架",
+    "studentId": 3102
+  },
+  {
+    "cas": "33704-61-9",
+    "odor": "溫暖木質、麝香、微辛香",
+    "roles": "基底／修飾",
+    "studentId": 3103
+  },
+  {
+    "cas": "1222-05-5",
+    "odor": "乾淨柔和麝香",
+    "roles": "基底／修飾",
+    "studentId": 3104
+  },
+  {
+    "cas": "60-12-8",
+    "odor": "柔和玫瑰花香",
+    "roles": "主題／骨架",
+    "studentId": 3105
+  },
+  {
+    "cas": "78-70-6",
+    "odor": "花香、柑橘、微木質",
+    "roles": "橋接／骨架",
+    "studentId": 3106
+  },
+  {
+    "cas": "107-75-5",
+    "odor": "柔和鈴蘭、潔淨花香",
+    "roles": "主題／骨架",
+    "studentId": 3107
+  },
+  {
+    "cas": "103-95-7",
+    "odor": "水感、清新花香",
+    "roles": "主題／修飾",
+    "studentId": 3108
+  },
+  {
+    "cas": "928-96-1",
+    "odor": "鮮綠葉、青草",
+    "roles": "修飾",
+    "studentId": 3109
+  },
+  {
+    "cas": "118-58-1",
+    "odor": "微甜花香、圓潤",
+    "roles": "橋接／基底",
+    "studentId": 3110
   }
 ];

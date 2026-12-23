@@ -7,15 +7,15 @@ const context=vm.createContext({window:{},console});
 for(const name of ['safety-data.js','material-catalog.js','safety-engine.js'])
   vm.runInContext(fs.readFileSync(path.join(root,name),'utf8'),context);
 const {HFUGUE_SAFETY_DATA:data,HFUGUE_CATALOG:catalog,HFUGUE_FORMULA_SAFETY:engine}=context.window;
-assert.equal(data.singleMolecules.length,14);
-assert.equal(new Set(data.singleMolecules.map(r=>r.cas)).size,14);
+assert.equal(data.singleMolecules.length,18);
+assert.equal(new Set(data.singleMolecules.map(r=>r.cas)).size,18);
 const materials=data.singleMolecules.map(r=>catalog.enrich({id:r.id,cas:r.cas,en:r.en,kind:'單體',personal:'my notes',advisors:[{name:'Hana',text:'keep'}]}));
 for(const m of materials){assert.equal(m.personal,'my notes');assert.equal(m.advisors[0].text,'keep');assert.ok(m.reference.sources.length);}
 const helional=materials.find(m=>m.cas==='1205-17-0');
 const citronellol=materials.find(m=>m.cas==='106-22-9');
 const cyclamen=materials.find(m=>m.cas==='103-95-7');
 const row=(m,pct,extra={})=>({materialId:m.id,rowPercentNumber:pct,amount:1,unit:'g',concentration:'100%',...extra});
-const check=(rows,cat='cat4',pct=15,opts={})=>engine.evaluateRows(rows,materials,cat,pct,opts);
+const check=(rows,cat='cat4',pct=15,opts={})=>engine.evaluateRows(rows,materials,cat,pct,{calculationBasis:'target',...opts});
 // Different product categories have genuinely different restrictions.
 assert.equal(check([row(cyclamen,3)])[0].numericWithinLimit,true);
 assert.equal(check([row(cyclamen,3)],'cat9')[0].level,'over');
@@ -24,7 +24,7 @@ assert.equal(check([row(cyclamen,3)],'cat10b')[0].numericWithinLimit,true);
 const split=check([row(helional,8),row(helional,8)],'cat4',20);
 assert.equal(split[0].level,'over');assert.equal(split[1].level,'over');assert.ok(Math.abs(split[0].aggregateActual-3.2)<1e-9);
 const duplicate={...citronellol,id:2005};
-assert.equal(engine.evaluateRows([row(citronellol,31),row(duplicate,31)],[...materials,duplicate],'cat4',20)[0].level,'over');
+assert.equal(engine.evaluateRows([row(citronellol,31),row(duplicate,31)],[...materials,duplicate],'cat4',20,{calculationBasis:'target'})[0].level,'over');
 // Exact thresholds, not rounded display strings, determine the result.
 assert.equal(check([row(helional,13)],'cat4',20)[0].level,'near');
 assert.equal(check([row(helional,13.001)],'cat4',20)[0].level,'over');
@@ -87,7 +87,7 @@ assert.equal(engine.resolve({id:9003,en:'Bitter Lemon fragrance',kind:'香基'})
 assert.equal(engine.resolve({id:9004,en:'Bitter Lemon',kind:'單體'}),null);
 assert.equal(engine.resolve({id:1001,en:'Not the supplier base',kind:'香基'}),null);
 const legacyRows=[row(historicalBase,20),row({id:1001,en:'Bitter Lemon',kind:'香基'},20)];
-const legacyResults=engine.evaluateRows(legacyRows,[historicalBase,{id:1001,en:'Bitter Lemon',kind:'香基'}],'cat4',30);
+const legacyResults=engine.evaluateRows(legacyRows,[historicalBase,{id:1001,en:'Bitter Lemon',kind:'香基'}],'cat4',30,{calculationBasis:'target'});
 assert.equal(legacyResults[0].level,'over');
 assert.equal(legacyResults[1].aggregateActual,12);
 
@@ -111,10 +111,15 @@ assert.equal(migrated.find(m=>m.id===13).personal,'PRIVATE NOTE');
 assert.equal(migrated.find(m=>m.id===13).advisors[0].text,'PRIVATE ADVICE');
 assert.equal(migrated.find(m=>m.id===3001).en,'My custom material');
 assert.equal(new Set(migrated.map(m=>m.id)).size,migrated.length);
-assert.equal(new Set(migrated.filter(m=>m.reference).map(m=>m.cas)).size,14);
+assert.equal(new Set(migrated.filter(m=>m.reference).map(m=>m.cas)).size,18);
 const count=migrated.length;vm.runInContext('loadDb()',context);
 assert.equal(vm.runInContext('db.length',context),count);
 assert.equal(vm.runInContext("parseConcentration('1%')",context),1);
 assert.equal(vm.runInContext("parseConcentration('0.5%')",context),.5);
 assert.equal(vm.runInContext("parseConcentration('0.15')",context),15);
-console.log('PASS: 14 identities, categories, aggregate limits, missing data, units, migration, notes, IDs, reloads, percentages');
+console.log('PASS: 18 identities, categories, aggregate limits, missing data, units, migration, notes, IDs, reloads, percentages');
+
+assert.equal(data.teachingMolecules.length,10);
+assert.equal(new Set(data.teachingMolecules.map(r=>r.cas)).size,10);
+for(const t of data.teachingMolecules){assert.ok(data.singleMolecules.some(r=>r.cas===t.cas));assert.ok(t.roles&&t.odor);}
+assert.equal(engine.resolve({id:9876,en:'OTNE',kind:'單體',cas:'68155-66-8'}).key,'cas:54464-57-2');
